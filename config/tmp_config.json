@@ -1,0 +1,25 @@
+{
+    "dataset": "maven",
+    "train_file": "data/maven/train_10types.json",
+    "dev_file": "data/maven/train_10types.json",
+    "test_file": "data/maven/train_10types.json",
+    "finetune_dir": "outputs/maven_t5_base_mini",
+    "cache_dir": "hf_cache",
+    "model_name": "t5-base",
+    "max_length": 256,
+    "batch_size": 4,
+    "eval_batch_size": 4,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 0.0005,
+    "num_train_epochs": 1,
+    "warmup_steps": 100,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "input_style": [
+        "triggerword",
+        "template"
+    ],
+    "output_style": [
+        "trigger"
+    ]
+}

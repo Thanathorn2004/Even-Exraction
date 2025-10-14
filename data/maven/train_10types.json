@@ -1,0 +1,802 @@
+[
+  {
+    "input": "Other factors contributed to the tsunami being largely undetected until it was too late and, although a tsunami watch was posted by an American tsunami warning center and a Japanese meteorological center, no information was delivered to people at the coast.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The aircraft received fire from an enemy machine gun and a dive bombing raid ensued, with three bombs being dropped on the Nicaraguan rebels.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The Battle of Leuthen was fought on 5 December 1757, at which Frederick the Great's Prussian army used maneuver and terrain to decisively defeat a much larger Austrian force commanded by Prince Charles of Lorraine and Count Leopold Joseph von Daun.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "This was the worst buffer stop collision on British main line railways, though exceeded by the Moorgate tragedy on the London Underground.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "The National Transportation Safety Board (NTSB) determined that the cause of the accident was pilot error.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "In addition to human losses, twelve of Sandino's animals were killed and eight were captured.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The Government of Russia and the Russian Navy came under intense criticism over the incident.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The explosion blew off both the inner and outer tube doors, ignited a fire, destroyed the bulkhead between the first and second compartments, damaged the control room, and incapacitated or killed the control room crew.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The Taiwan strait crisis began when the PRC seized the Yijiangshan Islands and forced the ROC to abandon the Tachen Islands, which were evacuated by the navies of the ROC and the US.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The battle raged from 2:30 to 4:00, with the Sandinistas being eventually driven back.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The tournament was to feature over 30 international cricketers and be the first of its kind in Sri Lanka.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Pantaleo was fired on August 19, 2019, five years after Garner's death.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "The battle was fought at the Silesian town of Leuthen, northwest of Breslau.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "An assault by 7,500 Landsknechts in the Codalunga sector of the walls (the one that was most bombarded during the siege) was repulsed by mercenary commander Citolo da Perugia, whose mines killed 300 attackers and injured 400 others.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The night before the Jackson show, bassist Gene Simmons played DJ on local rock-and-roll station Z106.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The final medal tally was led by Thailand, followed by Indonesia and Malaysia with host Singapore in fifth place.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "Within seven hours, the Prussians destroyed the Austrian force, erasing any advantage the Austrians had gained throughout the campaigning in the preceding summer and autumn.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "This was the final Masters appearance for former champion Tom Watson.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "When Flight 5634 was nearing Paris, a Korean Air Boeing 747 burst a tire on landing, causing controllers to close the runway briefly.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The primary sources are insufficient to fully explain the purposes behind Alfonso's siege, but historians are unanimous in attributing his actions to his ongoing conflict with his western neighbour, Alfonso VII, hero of the aforementioned \"Chronica\".",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "This was Singapore's first time as host of the ASEAN Para Games.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The arrival of a relief army led to a famous joust and the prolongation of the siege.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Specifically, an autopsy indicated that Garner's death resulted from \"[compression] of neck (choke hold), compression of chest and prone positioning during physical restraint by police\".",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Since the shock was felt with only moderate intensity well inland, and even less so at the shore, the surge arrived with little or no warning.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Four motorists on the bridge were killed.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "Major Floyd might wage a 'blood and thunder campaign,' but Sandino would adopt the hit-and-run tactics of guerrilla warfare.\"",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "Some U.S. officials falsely accused Saddam of harbouring and supporting al-Qaeda, while others cited the desire to end a repressive dictatorship and bring democracy to the people of Iraq.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "It had begun shortly before 16 October, if both the \"Chronica\" and the obituary of Burgos Cathedral are accurate.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "Two minutes and fifteen seconds after the initial blast, the sub was on the bottom when the intense initial fire triggered the detonation of between five and seven torpedo warheads.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "This decision stirred public protests and rallies, with charges of police brutality made by protesters.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Reviews for the event were generally negative, with reviewers criticizing the endings of the matches, stoppages for blood, and predictable match results.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "West Caribbean Airways Flight 708 was a West Caribbean Airways charter flight which crashed in a mountainous region in northwest Venezuela in the early hours of Tuesday, 16 August 2005, killing all 160 passengers and crew on board.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "Night of Champions (2014) was a professional wrestling pay-per-view (PPV) event and WWE Network event produced by WWE.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "It began in Jackson, Mississippi, marking the second time that a major recording act had started a tour in that city (Maze being the first).",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "A train arriving at the St Enoch terminal station failed to stop in time and collided heavily with the buffer stop, sustaining severe damage.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The Taiwan strait crisis began when the PRC seized the Yijiangshan Islands and forced the ROC to abandon the Tachen Islands, which were evacuated by the navies of the ROC and the US.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "After being ambushed by Sandinista forces at the Battle of San Fernando, Major Oliver Floyd's expedition of American Marines and Nicaraguan Provisional Guardsmen continued its advance into enemy-held territory in northern Nicaragua.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "A train arriving at the St Enoch terminal station failed to stop in time and collided heavily with the buffer stop, sustaining severe damage.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "In 1949, the Chinese Civil War ended with the victory of the Communist People's Republic of China (PRC).",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "Protests in Birmingham began with a boycott led by Shuttlesworth meant to pressure business leaders to open employment to people of all races, and end segregation in public facilities, restaurants, schools, and stores.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "In their first air combat, a small force of seemingly mismatched MiG-17s inflicted significant losses on much larger and more advanced American F-105 Thunderchief at a cost of 3 of their own, with an F-100 Super Sabre claiming the first probable American kill of the conflict.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The aircraft struck the 14th Street Bridge, which carries Interstate 395 between Washington, D.C. and Arlington County, Virginia.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "The battle also established beyond doubt Frederick's military reputation in European circles; it was arguably his greatest tactical victory.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "Fadl ibn Sahl was assassinated and al-Ma'mun left Khurasan for Baghdad, which he entered in 819.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "By exploiting the training of his troops and his superior knowledge of the terrain, Frederick created a diversion at one end of the battlefield, and moved most of his small army behind a series of low hillocks.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Collisions with buffer stops have frequently occurred over the years, the most recent fatal one in the UK being the London Cannon Street station rail crash in 1991.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The Games were deemed generally successful with its effective management of cost spent to host the games, arrangement of public transport and games promotion and with the rising standard of disabled sports competition amongst the Southeast Asian nations.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "It collapsed the bulkheads between the first three compartments and all the decks, tore a large hole in the hull, destroyed compartments four and five, and killed everyone still alive forward of the nuclear reactor in the fifth compartment.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "On the afternoon of 22 May 2013, a British Army soldier, Fusilier Lee Rigby of the Royal Regiment of Fusiliers, was attacked and killed by Michael Adebolajo and Michael Adebowale near the Royal Artillery Barracks in Woolwich, southeast London.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Ethnic Hungarians started a series of protests for the autonomy of Szeklerland, while the unionist movements (see \"Action 2012\") demanded the unification of Romania and Moldova, both in Romania and over the Prut.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The resulting fire killed several crew members and triggered a flash fire that consumed the remaining oxygen, suffocating the remaining survivors.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The Michael Jackson memorial service was held on July 7, 2009 at the Staples Center in Los Angeles where he had rehearsed for the London concerts the night before his death.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The 2011 Sri Lanka Premier League was a postponed Twenty20 cricket league.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Major Floyd's Marine and Provisional Guard expedition eventually reached the area one mile southeast of Santa Clara, where they were attacked by a force of between 60 and 120 (possibly up to 150) Sandinista insurgents who were armed with two machine guns.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "A train arriving at the St Enoch terminal station failed to stop in time and collided heavily with the buffer stop, sustaining severe damage.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The 2015 ASEAN Para Games, officially known as the 8th ASEAN Para Games was a Southeast Asian disabled multi-sport event hosted by the city-state of SingaporeUnlike the previous editions the games were held six months after the closing of the 2015 Southeast Asian Games from 3 to 9 December 2015.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "This was the worst buffer stop collision on British main line railways, though exceeded by the Moorgate tragedy on the London Underground.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "The chief narrative source for the siege of Bayonne is the \"Chronica Adefonsi imperatoris\", a contemporary account of events in Spain compiled to celebrate the feats of Alfonso VII of León and Castile.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The latter had concluded an alliance with Alfonso's eastern neighbour, Raymond Berengar III of Barcelona, by marrying his daughter, Berengaria, in 1127.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "Of the five championships contested, three changed hands.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Lacking information, families of the victims engaged in an angry and volatile meeting with newly elected President Vladimir Putin.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The 2016 Masters Tournament was the 80th edition of the Masters Tournament, held April 7–10 at Augusta National Golf Club in Augusta, Georgia.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "However, Augusto César Sandino would later admit to losing up to 60 men killed and wounded during the action (although this number may include the casualties from the air raid prior to the battle).",
+    "target": "[Attack]"
+  },
+  {
+    "input": "In the words of the \"Chronica\": \"Count Pedro asked the Count of Toulouse for single combat\" (\"comes Petrus petiit comiti Tolosano singulare certamen\"), \"both went out to fight much like two strong lions\" (\"sicut duo leones fortes\"), and \"Count Pedro was wounded by Alfonso's lance and, falling from his horse, broke his arm and died a few days later\" (\"et vulneratus est comes Petrus ab hasta comitis Adefonsi et, cadens de equo, fractum est brachium eius et post paucos dies mortuus est\").",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "On 19 December 2013, both of the attackers were found guilty of Rigby's murder.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Adebolajo and Adebowale ran him down with a car, then used knives and a cleaver to stab and hack him to death.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Singapore is the seventh nation to host the event after Malaysia, Vietnam, Philippines, Thailand, Indonesia and Myanmar.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The July 2006 earthquake was also centered in the Indian Ocean, from the coast of Java, and had a duration of more than three minutes.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Historians have interpreted the conflict variously; in the words of the Iranologist Elton L. Daniel, it has been regard as \"a conflict over the succession between a rather incompetent, besotted al-Amin and his shrewdly competent brother al-Ma'mun; as the product of harem intrigues; as an extension of the personal rivalry between the ministers al-Fadl b. Rabi' and al-Fadl b. Sahl; or as a struggle between Arabs and Persians for the control of the government\".",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Vice-Admiral Valery Ryazantsev drew attention to systemic faults in the Russian Navy, such as the risky use of highly volatile HTP torpedoes known to have caused the sinking of .",
+    "target": "[Motion]"
+  },
+  {
+    "input": "The pilots failed to switch on the engines' internal ice protection systems, used reverse thrust in a snowstorm prior to takeoff, tried to use the jet exhaust of a plane in front of them to melt their ice, and failed to abort the takeoff even after detecting a power problem while taxiing and seeing ice and snow buildup on the wings.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "The attack was condemned by political and Muslim leaders in the United Kingdom and in the international press.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "It struck seven occupied vehicles on the bridge and destroyed of guard rail before it plunged through the ice into the Potomac River.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "On the afternoon of 22 May 2013, a British Army soldier, Fusilier Lee Rigby of the Royal Regiment of Fusiliers, was attacked and killed by Michael Adebolajo and Michael Adebowale near the Royal Artillery Barracks in Woolwich, southeast London.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The event drew 197,000 pay-per-view buys, and was attended live by 11,000 people.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The Glasgow St Enoch rail accident occurred on 27 July 1903.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The Battle of Leuthen was fought on 5 December 1757, at which Frederick the Great's Prussian army used maneuver and terrain to decisively defeat a much larger Austrian force commanded by Prince Charles of Lorraine and Count Leopold Joseph von Daun.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "When the campaign ran low on adult volunteers, James Bevel, SCLC's Director of Direct Action, thought of the idea of having students become the main demonstrators in the Birmingham campaign.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The Games were deemed generally successful with its effective management of cost spent to host the games, arrangement of public transport and games promotion and with the rising standard of disabled sports competition amongst the Southeast Asian nations.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The attacking army was probably already passing through the Pyrenees when, on 4 September 1130, Alfonso visited a chapel in Ardanés, a now depopulated village in the Valle de Hecho.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "However, Augusto César Sandino would later admit to losing up to 60 men killed and wounded during the action (although this number may include the casualties from the air raid prior to the battle).",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The First Taiwan Strait Crisis (also the Formosa Crisis, the 1954–1955 Taiwan Strait Crisis, the Offshore Islands Crisis, and the 1955 Taiwan Strait Crisis) was a brief armed conflict between the Communist People's Republic of China (PRC) and the Nationalist Republic of China (ROC) in Taiwan.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The Siege of Bayonne was launched by Alfonso the Battler, King of Aragon and Navarre, apparently against the Duke of Aquitaine, William X, and lasted from October 1130 to October 1131.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "The case became a cause célèbre for civil rights campaigners in the United Kingdom.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The 2015 ASEAN Para Games, officially known as the 8th ASEAN Para Games was a Southeast Asian disabled multi-sport event hosted by the city-state of SingaporeUnlike the previous editions the games were held six months after the closing of the 2015 Southeast Asian Games from 3 to 9 December 2015.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "When Officer Pantaleo placed his hands on Garner, Garner refused to cooperate and pulled his arms away.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "A post mortem indicated that the head injury alone would not have killed him.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The clash at Santa Clara, along with the previous battles at Ocotal and San Fernando (both of which also took place in July 1927) convinced Sandino to alter his tactics.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The siege continued through the summer, but in July and August Alfonso was leading forces in a place called \"Rocha Tallata\" or \"Rocathalada\", possibly modern Peyrehorade.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "Rigby was off duty and walking along Wellington Street when he was attacked.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Vice-Admiral Valery Ryazantsev drew attention to systemic faults in the Russian Navy, such as the risky use of highly volatile HTP torpedoes known to have caused the sinking of .",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Reviews for the event were generally negative, with reviewers criticizing the endings of the matches, stoppages for blood, and predictable match results.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Pedro, for reasons unknown, challenged him to a joust.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The proposed tournament included seven teams representing the provinces of Sri Lanka.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "However, Augusto César Sandino would later admit to losing up to 60 men killed and wounded during the action (although this number may include the casualties from the air raid prior to the battle).",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Nearby ships felt the initial explosion and a second, much larger, explosion, yet the Russian Navy did not realise that an accident had occurred and did not initiate a search for the sub for more than six hours.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Spieth led the tournament from the first round and built a five-shot lead going to the back nine on Sunday, but lost six shots to par over the next three holes culminating in a quadruple-bogey on the 12th hole where he hit two balls into Rae's Creek.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Never again would he foolishly 'stand his ground,' nor would he try to redeem an attack that had hopelessly bogged down.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "The Battle of Santa Clara took place on 27 July 1927, during the American occupation of Nicaragua of 1926–1933.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "It subsequently relates how for several days he plundered the countryside around Bayonne before assaulting the city's walls with siege engines brought from Aragon.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "The pilots failed to switch on the engines' internal ice protection systems, used reverse thrust in a snowstorm prior to takeoff, tried to use the jet exhaust of a plane in front of them to melt their ice, and failed to abort the takeoff even after detecting a power problem while taxiing and seeing ice and snow buildup on the wings.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "It took place on September 21, 2014, at the Bridgestone Arena in Nashville, Tennessee, and was the eighth annual Night of Champions event.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "According to author Neill Macaulay, \"he would attack only when the odds were heavily in his favor-when he clearly had the advantages of surprise, cover, and superior firepower.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "After the Battle of Santa Clara, the Sandinistas fell back to \"the jungles around El Chipote mountain,\" which was \"ideal country for guerrilla warfare.\"",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Two days later the Germans began another gas attack but the wind turned and blew the gas back over the German lines.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "After the Battle of Santa Clara, the Sandinistas fell back to \"the jungles around El Chipote mountain,\" which was \"ideal country for guerrilla warfare.\"",
+    "target": "[Motion]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Several thousand kilometers to the southeast, surges of several meters were observed in northwestern Australia, but in Java the tsunami runups (height above normal sea level) were typically and resulted in the deaths of more than 600 people.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "On the 27 July two American airplanes spotted forty Sandinistas waiting in ambush.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Seven days after the sinking, Norwegian divers finally opened a hatch to the escape trunk in the boat's flooded ninth compartment to find no survivors.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "The show was notable in that it didn't feature much of the pyrotechnics or other stage effects the band is known for, the exception being Gene Simmons fire breathing.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Led by Martin Luther King Jr., James Bevel, Fred Shuttlesworth and others, the campaign of nonviolent direct action culminated in widely publicized confrontations between young black students and white civic authorities, and eventually led the municipal government to change the city's discrimination laws.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "It was scheduled as the first edition of the new Twenty20 domestic cricket competition in Sri Lanka, from 19 July to 4 August.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The Aragonese king himself remained at the siege throughout the end of 1130, as charters he issued on 19 November and in December indicate.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Singapore is the seventh nation to host the event after Malaysia, Vietnam, Philippines, Thailand, Indonesia and Myanmar.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The siege began with knights, infantry, and siege engines and included the plundering of the environs of the city and assaults on its walls.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The Battle of Santa Clara took place on 27 July 1927, during the American occupation of Nicaragua of 1926–1933.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The battle was fought at the Silesian town of Leuthen, northwest of Breslau.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "They told passers-by that they had killed a soldier to avenge the killing of Muslims by the British armed forces.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "They told passers-by that they had killed a soldier to avenge the killing of Muslims by the British armed forces.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "A coroner's jury in 2000 returned a verdict that Alder was unlawfully killed.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "At the beginning of the tour, the band had finished recording their album \"Soul to Soul\".",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "The Siege of Bayonne was launched by Alfonso the Battler, King of Aragon and Navarre, apparently against the Duke of Aquitaine, William X, and lasted from October 1130 to October 1131.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "Within 48 hours, Frederick had laid siege to Breslau, which resulted in that city's surrender on 19–20 December.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The sinking of the nuclear-powered \"Kursk\" (Russian: ) took place during the first major Russian naval exercise in more than ten years, in the Barents Sea on 12 August 2000, killing all 118 personnel on board.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The 2006 Pangandaran earthquake and tsunami occurred on July 17 at along a subduction zone off the coast of west and central Java, a large and densely populated island in the Indonesian archipelago.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "He had been preparing for a series of comeback concerts at London's O Arena from July 2009 to March 2010.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "Nearby ships felt the initial explosion and a second, much larger, explosion, yet the Russian Navy did not realise that an accident had occurred and did not initiate a search for the sub for more than six hours.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Circa mid 14th century the Balkans were politically disunited into a number of small states frequently in competition with each other and there was no single strong entity with a powerful enough army to withstand the Muslim invaders.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The wars resulted with the collapse and subordination of the Bulgarian Empire, and effectively came to an end with the Ottoman conquest of Tarnovo in July 1393, although other Bulgarian territories, such as the Tsardom of Vidin, held out slightly longer.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "It was the first and only offensive launched solely by the United States Army in World War I, and the attack caught the Germans in the process of retreating.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The Soul to Soul Tour was a concert tour through North America, Europe and Australasia, undertaken by American blues rock band Stevie Ray Vaughan and Double Trouble from 1985 through 1986.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "By exploiting the training of his troops and his superior knowledge of the terrain, Frederick created a diversion at one end of the battlefield, and moved most of his small army behind a series of low hillocks.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "Sixteen people were killed and 27 injured.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The American and Nicaraguan government forces didn't suffer any casualties, while five dead rebels were found on the battlefield.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The men dragged Rigby's body into the road and remained at the scene until police arrived.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "An inexperienced driver on a special train from Ardrossan was signalled into a platform that he did not realise was much shorter than the others, because it terminated short of the overall roof and well short of the main concourse.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "The surprise attack in oblique order on the unsuspecting Austrian flank baffled Prince Charles; the Prince took several hours to realize that the main action was to his left, and not to his right.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "An estimated 151,000 to 600,000 or more Iraqis were killed in the first three to four years of conflict.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "It was opened by Tony Tan Keng Yam, the President of Singapore at the Singapore Indoor Stadium.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The aircraft received fire from an enemy machine gun and a dive bombing raid ensued, with three bombs being dropped on the Nicaraguan rebels.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Eventually, the commission concluded that poor oversight, budget cuts, and incomplete maintenance inspections contributed to the explosion.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "The Birmingham campaign, or Birmingham movement, was a movement organized in early 1963 by the Southern Christian Leadership Conference (SCLC) to bring attention to the integration efforts of African Americans in Birmingham, Alabama.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The shock had a moment magnitude of 7.7 and a maximum perceived intensity of IV (\"Light\") in Jakarta, the capital and largest city of Indonesia.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "The explosion blew off both the inner and outer tube doors, ignited a fire, destroyed the bulkhead between the first and second compartments, damaged the control room, and incapacitated or killed the control room crew.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "The wave of civil demonstrations started in January 2012, once with the introduction of a new health reform legislation.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "More than two years after the sinking, the Russian government completed a 133-volume, top-secret investigation of the disaster.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "Only Pondicherry was able to resist, and a siege was instigated on 1 August 1793 by Colonel John Braithwaite while Cornwallis imposed a naval blockade.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "This may have prompted Alfonso to make an attack on Raymond's allies north of the Pyrenees in an effort to scuttle Raymond's political aspirations there, for Raymond was an ally of the Duke of Aquitaine.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Led by Martin Luther King Jr., James Bevel, Fred Shuttlesworth and others, the campaign of nonviolent direct action culminated in widely publicized confrontations between young black students and white civic authorities, and eventually led the municipal government to change the city's discrimination laws.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The resulting fire killed several crew members and triggered a flash fire that consumed the remaining oxygen, suffocating the remaining survivors.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Matches on the undercard included Randy Orton against Edge, CM Punk facing Rey Mysterio, and Drew McIntyre defending the WWE Intercontinental Championship against Kofi Kingston.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The resulting fire killed several crew members and triggered a flash fire that consumed the remaining oxygen, suffocating the remaining survivors.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "After being ambushed by Sandinista forces at the Battle of San Fernando, Major Oliver Floyd's expedition of American Marines and Nicaraguan Provisional Guardsmen continued its advance into enemy-held territory in northern Nicaragua.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The video coverage of the meeting was sanitised for Russian audiences but leaked to international media, later shocking Russian audiences when they saw footage of a mother being forcibly sedated before she was removed from the meeting.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "Protests in Birmingham began with a boycott led by Shuttlesworth meant to pressure business leaders to open employment to people of all races, and end segregation in public facilities, restaurants, schools, and stores.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The Board of Control for Cricket in India had also decided not to allow Indian players to play in the tournament.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Leuthen was the last battle at which Prince Charles commanded the Austrian Army, before his sister-in-law, Empress Maria Theresa, appointed him as governor of the Habsburg Netherlands and placed Leopold Joseph von Daun in command of the army.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "According to the \"Chronica\", \"during the time when Alfonso was at war with the rebel nobles ... the King of Aragon had mobilised sizeable armies of knights and infantrymen ... had traveled then beyond his own borders to Gascony [where] he surrounded the city of Bayonne which is located near the Garonne River.\"",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "Nearby ships felt the initial explosion and a second, much larger, explosion, yet the Russian Navy did not realise that an accident had occurred and did not initiate a search for the sub for more than six hours.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "(According to the medical examiner's definition, a homicide is a death caused by the intentional actions of another person or persons; the use of the term does not necessarily mean that a crime was committed.)",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The official investigation, after most of the wreck was raised along with analysis of pieces of debris, concluded that the crew of Kursk was preparing to load a dummy 65–76 \"Kit\" torpedo when a faulty weld in its casing leaked high-test peroxide (HTP), causing the torpedo's kerosene fuel to explode.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "However, Augusto César Sandino would later admit to losing up to 60 men killed and wounded during the action (although this number may include the casualties from the air raid prior to the battle).",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The 2015 ASEAN Para Games, officially known as the 8th ASEAN Para Games was a Southeast Asian disabled multi-sport event hosted by the city-state of SingaporeUnlike the previous editions the games were held six months after the closing of the 2015 Southeast Asian Games from 3 to 9 December 2015.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "When Flight 5634 was nearing Paris, a Korean Air Boeing 747 burst a tire on landing, causing controllers to close the runway briefly.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "On January 13, 1982, the Boeing 737-222 registered as N62AF crashed into the 14th Street Bridge over the Potomac River just two miles from the White House.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "A New York Police Department disciplinary hearing regarding Pantaleo's treatment of Garner was held in the summer of 2019; on August 2, 2019, an administrative judge recommended that Pantaleo's employment be terminated.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "Eventually, the commission concluded that poor oversight, budget cuts, and incomplete maintenance inspections contributed to the explosion.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The 2006 Pangandaran earthquake and tsunami occurred on July 17 at along a subduction zone off the coast of west and central Java, a large and densely populated island in the Indonesian archipelago.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "It began in Jackson, Mississippi, marking the second time that a major recording act had started a tour in that city (Maze being the first).",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The thrash metal group Anthrax opened for Kiss at the Thomas & Mack show in Las Vegas and at the Pacific Amphitheatre show in Costa Mesa.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The video coverage of the meeting was sanitised for Russian audiences but leaked to international media, later shocking Russian audiences when they saw footage of a mother being forcibly sedated before she was removed from the meeting.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "Moreover, they concluded that the rescue operation was unjustifiably delayed and that the Russian Navy was completely unprepared to respond to the disaster.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "The Taiwan strait crisis began when the PRC seized the Yijiangshan Islands and forced the ROC to abandon the Tachen Islands, which were evacuated by the navies of the ROC and the US.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The Battle of Leuthen was fought on 5 December 1757, at which Frederick the Great's Prussian army used maneuver and terrain to decisively defeat a much larger Austrian force commanded by Prince Charles of Lorraine and Count Leopold Joseph von Daun.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Reviews for the event were generally negative, with reviewers criticizing the endings of the matches, stoppages for blood, and predictable match results.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "Several thousand kilometers to the southeast, surges of several meters were observed in northwestern Australia, but in Java the tsunami runups (height above normal sea level) were typically and resulted in the deaths of more than 600 people.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The battle is commemorated in Largs by an early 20th-century monument, and festivities held there annually since the 1980s.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The battle raged from 2:30 to 4:00, with the Sandinistas being eventually driven back.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Eight matches were contested at the event.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The crash killed 4 passengers, and 19 further were injured in the accident.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The sinking of the nuclear-powered \"Kursk\" (Russian: ) took place during the first major Russian naval exercise in more than ten years, in the Barents Sea on 12 August 2000, killing all 118 personnel on board.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The official investigation, after most of the wreck was raised along with analysis of pieces of debris, concluded that the crew of Kursk was preparing to load a dummy 65–76 \"Kit\" torpedo when a faulty weld in its casing leaked high-test peroxide (HTP), causing the torpedo's kerosene fuel to explode.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "After Garner lost consciousness, officers turned him onto his side to ease his breathing.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "The resulting fire killed several crew members and triggered a flash fire that consumed the remaining oxygen, suffocating the remaining survivors.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "Twenty days after the city was cut off, Braithwaite began a bombardment of the defences.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "On arrival at the police station Alder was \"partially dragged and partially carried,\" handcuffed and unconscious, from a police van and placed on the floor of the custody suite.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Around 1811 athletes participated at the Games, which featured 336 events in 15 sports.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "There were no direct effects of the earthquake's shaking due to its low intensity, and the large loss of life from the event was due to the resulting tsunami, which inundated a portion of the Java coast that had been unaffected by the earlier 2004 Indian Ocean earthquake and tsunami that was off the coast of Sumatra.",
+    "target": "[Catastrophe]"
+  }
+]

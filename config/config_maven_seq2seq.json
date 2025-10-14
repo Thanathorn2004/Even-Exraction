@@ -1,0 +1,37 @@
+{
+    "dataset": "maven",
+
+    "train_file": "data/maven/train.jsonl",
+    "dev_file": "data/maven/valid.jsonl",
+    "test_file": "data/maven/test.jsonl",
+
+    "finetune_dir": "outputs/maven_t5_base_mini",
+    "cache_dir": "hf_cache",
+
+    "model_name": "t5-base",
+    "max_length": 512,
+    "batch_size": 16,
+    "eval_batch_size": 16,
+    "gradient_accumulation_steps": 2,
+
+    "learning_rate": 3e-5,
+    "num_train_epochs": 3,
+    "warmup_steps": 500,
+    "weight_decay": 0.01,
+
+    "seed": 42,
+
+    "input_style": ["triggerword", "template"],
+    "output_style": ["argument:roletype"],
+
+    "do_train": true,
+    "do_eval": true,
+    "do_predict": true,
+
+    "logging_steps": 100,
+    "save_steps": 1000,
+    "eval_steps": 1000,
+
+    "generation_max_length": 128,
+    "generation_num_beams": 4
+}

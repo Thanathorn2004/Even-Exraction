@@ -1,0 +1,122 @@
+[
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Several thousand kilometers to the southeast, surges of several meters were observed in northwestern Australia, but in Java the tsunami runups (height above normal sea level) were typically and resulted in the deaths of more than 600 people.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "Spieth led the tournament from the first round and built a five-shot lead going to the back nine on Sunday, but lost six shots to par over the next three holes culminating in a quadruple-bogey on the 12th hole where he hit two balls into Rae's Creek.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The official investigation, after most of the wreck was raised along with analysis of pieces of debris, concluded that the crew of Kursk was preparing to load a dummy 65–76 \"Kit\" torpedo when a faulty weld in its casing leaked high-test peroxide (HTP), causing the torpedo's kerosene fuel to explode.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "After the Battle of Santa Clara, the Sandinistas fell back to \"the jungles around El Chipote mountain,\" which was \"ideal country for guerrilla warfare.\"",
+    "target": "[Motion]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The battle was fought at the Silesian town of Leuthen, northwest of Breslau.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "An abnormally slow rupture at the Sunda Trench and a tsunami that was unusually strong relative to the size of the earthquake were both factors that led to it being categorized as a tsunami earthquake.",
+    "target": "[Catastrophe]"
+  },
+  {
+    "input": "Lacking information, families of the victims engaged in an angry and volatile meeting with newly elected President Vladimir Putin.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "The aircraft struck the 14th Street Bridge, which carries Interstate 395 between Washington, D.C. and Arlington County, Virginia.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Circa mid 14th century the Balkans were politically disunited into a number of small states frequently in competition with each other and there was no single strong entity with a powerful enough army to withstand the Muslim invaders.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "The official investigation, after most of the wreck was raised along with analysis of pieces of debris, concluded that the crew of Kursk was preparing to load a dummy 65–76 \"Kit\" torpedo when a faulty weld in its casing leaked high-test peroxide (HTP), causing the torpedo's kerosene fuel to explode.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "A coroner's jury in 2000 returned a verdict that Alder was unlawfully killed.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "The attack was condemned by political and Muslim leaders in the United Kingdom and in the international press.",
+    "target": "[Attack]"
+  },
+  {
+    "input": "Led by Martin Luther King Jr., James Bevel, Fred Shuttlesworth and others, the campaign of nonviolent direct action culminated in widely publicized confrontations between young black students and white civic authorities, and eventually led the municipal government to change the city's discrimination laws.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "According to the \"Chronica\", \"during the time when Alfonso was at war with the rebel nobles ... the King of Aragon had mobilised sizeable armies of knights and infantrymen ... had traveled then beyond his own borders to Gascony [where] he surrounded the city of Bayonne which is located near the Garonne River.\"",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The battle also established beyond doubt Frederick's military reputation in European circles; it was arguably his greatest tactical victory.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The Siege of Bayonne was launched by Alfonso the Battler, King of Aragon and Navarre, apparently against the Duke of Aquitaine, William X, and lasted from October 1130 to October 1131.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "This decision stirred public protests and rallies, with charges of police brutality made by protesters.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "The Battle of Leuthen was fought on 5 December 1757, at which Frederick the Great's Prussian army used maneuver and terrain to decisively defeat a much larger Austrian force commanded by Prince Charles of Lorraine and Count Leopold Joseph von Daun.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "The resulting fire killed several crew members and triggered a flash fire that consumed the remaining oxygen, suffocating the remaining survivors.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "The night before the Jackson show, bassist Gene Simmons played DJ on local rock-and-roll station Z106.",
+    "target": "[Social_event]"
+  },
+  {
+    "input": "Protests in Birmingham began with a boycott led by Shuttlesworth meant to pressure business leaders to open employment to people of all races, and end segregation in public facilities, restaurants, schools, and stores.",
+    "target": "[Process_end]"
+  },
+  {
+    "input": "They told passers-by that they had killed a soldier to avenge the killing of Muslims by the British armed forces.",
+    "target": "[Killing]"
+  },
+  {
+    "input": "Reviews for the event were generally negative, with reviewers criticizing the endings of the matches, stoppages for blood, and predictable match results.",
+    "target": "[Competition]"
+  },
+  {
+    "input": "After being ambushed by Sandinista forces at the Battle of San Fernando, Major Oliver Floyd's expedition of American Marines and Nicaraguan Provisional Guardsmen continued its advance into enemy-held territory in northern Nicaragua.",
+    "target": "[Hostile_encounter]"
+  },
+  {
+    "input": "By exploiting the training of his troops and his superior knowledge of the terrain, Frederick created a diversion at one end of the battlefield, and moved most of his small army behind a series of low hillocks.",
+    "target": "[Motion]"
+  },
+  {
+    "input": "Two days later the Germans began another gas attack but the wind turned and blew the gas back over the German lines.",
+    "target": "[Process_start]"
+  },
+  {
+    "input": "The National Transportation Safety Board (NTSB) determined that the cause of the accident was pilot error.",
+    "target": "[Causation]"
+  },
+  {
+    "input": "After Garner lost consciousness, officers turned him onto his side to ease his breathing.",
+    "target": "[Motion]"
+  }
+]

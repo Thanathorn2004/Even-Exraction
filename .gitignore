@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv*/
+myenv/
+hf_cache/
+
+# Outputs
+outputs/
+*.csv
+*.log
+nohup.out
+
+# VS Code
+.vscode/

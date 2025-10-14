@@ -1,0 +1,17 @@
+INFO: \U0001f680 Loaded config from config/config_maven_seq2seq.json
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+INFO: \U0001f4e6 Loaded 180 samples from data/maven/train_10types.json
+INFO: \U0001f4e6 Loaded 20 samples from data/maven/train_10types.json
+Map:   0%|          | 0/180 [00:00<?, ? examples/s]Map: 100%|##########| 180/180 [00:00<00:00, 3079.05 examples/s]
+Map:   0%|          | 0/20 [00:00<?, ? examples/s]Map: 100%|##########| 20/20 [00:00<00:00, 2102.67 examples/s]
+Traceback (most recent call last):
+  File "C:\Users\User\Downloads\COFFEE-master\COFFEE-master\src\train_generator_mini.py", line 132, in <module>
+    main(args.config)
+    ~~~~^^^^^^^^^^^^^
+  File "C:\Users\User\Downloads\COFFEE-master\COFFEE-master\src\train_generator_mini.py", line 91, in main
+    training_args = TrainingArguments(
+        output_dir=save_dir,
+    ...<8 lines>...
+        report_to="none"
+    )
+TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy'
