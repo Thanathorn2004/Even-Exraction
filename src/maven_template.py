@@ -8,23 +8,15 @@ class MavenEventTemplate:
         self.lang = lang
 
     def get_training_data(self):
-        """
-        สร้าง training data จาก 1 instance (1 sentence/doc)
-        format input → output ตาม COFFEE seq2seq
-        """
         results = []
         sentence = " ".join(self.tokens)
 
         for event in self.events:
-            # ---- Trigger ----
             trigger = event.get("trigger", {})
             trigger_word = trigger.get("text", "")
             event_type = event.get("type", "UNK")
-
-            # input ที่บังคับใช้ trigger
             input_text = f"{sentence} <|triggerword|> {trigger_word} <|template|> {event_type}"
 
-            # output สำหรับ trigger classification
             results.append((
                 input_text,
                 f"<|triggerword|> {trigger_word} [{event_type}]",
@@ -33,7 +25,6 @@ class MavenEventTemplate:
                 "trigger"
             ))
 
-            # ---- Arguments ----
             for arg in event.get("arguments", []):
                 role_type = arg.get("role", "UNK")
                 arg_text = arg.get("text", "")
@@ -48,10 +39,5 @@ class MavenEventTemplate:
 
         return results
 
-
 def event_template_generator(tokens, triggers, roles, input_style, output_style, vocab, lang):
-    """
-    Adapter สำหรับ generate_data.py
-    - MAVEN ไม่มี triggers, roles แยกออกมา → ต้องใช้ events แทน
-    """
     return MavenEventTemplate(tokens, triggers, input_style, output_style, vocab, lang)

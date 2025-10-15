@@ -66,13 +66,13 @@ def main():
     tokenizer = AutoTokenizer.from_pretrained(config.model_name, cache_dir=config.cache_dir)
 
     train_dataset = Seq2SeqDataset(tokenizer,
-                                   os.path.join(config.finetune_dir, "train_input.json"),
-                                   os.path.join(config.finetune_dir, "train_target.json"),
-                                   max_length=config.max_length)
+                                os.path.join(config.finetune_dir, "train_input.json"),
+                                os.path.join(config.finetune_dir, "train_target.json"),
+                                max_length=config.max_length)
     dev_dataset = Seq2SeqDataset(tokenizer,
-                                 os.path.join(config.finetune_dir, "dev_input.json"),
-                                 os.path.join(config.finetune_dir, "dev_target.json"),
-                                 max_length=config.max_length)
+                                os.path.join(config.finetune_dir, "dev_input.json"),
+                                os.path.join(config.finetune_dir, "dev_target.json"),
+                                max_length=config.max_length)
 
     model = AutoModelForSeq2SeqLM.from_pretrained(config.model_name, cache_dir=config.cache_dir)
 
@@ -117,9 +117,9 @@ def main():
 
     if config.do_predict:
         test_dataset = Seq2SeqDataset(tokenizer,
-                                      os.path.join(config.finetune_dir, "test_input.json"),
-                                      os.path.join(config.finetune_dir, "test_target.json"),
-                                      max_length=config.max_length)
+                                    os.path.join(config.finetune_dir, "test_input.json"),
+                                    os.path.join(config.finetune_dir, "test_target.json"),
+                                    max_length=config.max_length)
         preds = trainer.predict(test_dataset)
         logger.info(f"Prediction done! {len(preds.predictions)} samples")
 

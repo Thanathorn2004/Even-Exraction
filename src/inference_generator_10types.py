@@ -3,16 +3,10 @@ from transformers import T5Tokenizer, T5ForConditionalGeneration
 import json
 import os
 
-# -------------------------------------------------------
-# ✅ CONFIG
-# -------------------------------------------------------
 CONFIG_PATH = "config/config_maven_seq2seq.json"
 MODEL_DIR = "outputs/maven_t5_base_mini/maven_t5_10types_mini"
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
-# -------------------------------------------------------
-# ✅ LOAD MODEL
-# -------------------------------------------------------
 def load_model():
     if not os.path.exists(MODEL_DIR):
         raise FileNotFoundError(f"❌ Model not found at: {MODEL_DIR}")
@@ -26,9 +20,6 @@ def load_model():
     print("✅ Model and tokenizer loaded successfully.")
     return tokenizer, model
 
-# -------------------------------------------------------
-# ✅ PREDICTION FUNCTION
-# -------------------------------------------------------
 def predict_event(sentence, tokenizer, model):
     if not sentence.strip():
         return "⚠️ Please enter a valid sentence."
@@ -46,9 +37,6 @@ def predict_event(sentence, tokenizer, model):
     prediction = tokenizer.decode(output[0], skip_special_tokens=True)
     return prediction
 
-# -------------------------------------------------------
-# ✅ MAIN LOOP
-# -------------------------------------------------------
 if __name__ == "__main__":
     tokenizer, model = load_model()
     print("\n==============================================")

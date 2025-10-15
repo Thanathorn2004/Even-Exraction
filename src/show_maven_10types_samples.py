@@ -8,7 +8,6 @@ OUTPUT_TXT = Path("outputs/maven_10types_selected.txt")
 OUTPUT_XLSX = Path("outputs/maven_10types_selected.xlsx")
 
 def main():
-    # ===== โหลดข้อมูล =====
     if not DATA_PATH.exists():
         raise FileNotFoundError(f"❌ ไม่พบไฟล์ {DATA_PATH}")
 
@@ -16,15 +15,12 @@ def main():
         data = json.load(f)
 
     print(f"✅ Loaded {len(data)} samples from {DATA_PATH}")
-
-    # ===== สร้างรายการประเภททั้งหมด =====
     event_types = sorted(set(d["target"] for d in data))
     print("\n=== 📋 Event Type Menu ===")
     for i, t in enumerate(event_types, 1):
         print(f"{i:2d}. {t}")
     print(" 0. 🔹 Show all types")
 
-    # ===== รับค่าที่ผู้ใช้เลือก =====
     try:
         choice = int(input("\n👉 Choose event type number (0 for all): "))
     except ValueError:
@@ -41,14 +37,10 @@ def main():
     else:
         print("⚠️ Invalid choice.")
         return
-
-    # ===== แสดงผลในเทอร์มินัล =====
     for i, d in enumerate(selected_data, 1):
         print(f"{i:03d}. INPUT : {d['input']}")
         print(f"     TARGET: {d['target']}")
         print("-" * 100)
-
-    # ===== บันทึกเป็นไฟล์ =====
     OUTPUT_TXT.parent.mkdir(parents=True, exist_ok=True)
     with open(OUTPUT_TXT, "w", encoding="utf-8") as f:
         for i, d in enumerate(selected_data, 1):

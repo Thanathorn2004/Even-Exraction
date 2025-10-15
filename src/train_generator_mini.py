@@ -11,15 +11,9 @@ from transformers import (
 )
 from datasets import Dataset
 
-# -------------------------------------------------------
-# ✅ LOGGING CONFIG
-# -------------------------------------------------------
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 logger = logging.getLogger(__name__)
 
-# -------------------------------------------------------
-# ✅ LOAD DATASET
-# -------------------------------------------------------
 def load_json_dataset(file_path, limit=None):
     """โหลด dataset จากไฟล์ JSON (list)"""
     if not os.path.exists(file_path):
@@ -35,9 +29,6 @@ def load_json_dataset(file_path, limit=None):
     logger.info(f"📦 Loaded {len(data)} samples from {file_path}")
     return Dataset.from_list(data)
 
-# -------------------------------------------------------
-# ✅ TOKENIZATION FUNCTION
-# -------------------------------------------------------
 def tokenize_function(examples, tokenizer, config):
     inputs = tokenizer(
         examples["input"],
@@ -54,9 +45,6 @@ def tokenize_function(examples, tokenizer, config):
     inputs["labels"] = labels["input_ids"]
     return inputs
 
-# -------------------------------------------------------
-# ✅ MAIN TRAINING FUNCTION
-# -------------------------------------------------------
 def main(config_path):
     with open(config_path, "r", encoding="utf-8") as f:
         config = json.load(f)
@@ -66,29 +54,19 @@ def main(config_path):
     tokenizer = T5Tokenizer.from_pretrained(model_name)
     model = T5ForConditionalGeneration.from_pretrained(model_name)
 
-    # -------------------------------------------------------
-    # ✅ LOAD DATA (ใช้ dataset ใหม่ 10 types)
-    # -------------------------------------------------------
     train_path = "data/maven/train_10types.json"
-    dev_path = "data/maven/train_10types.json"  # ใช้ชุดเดียวกันเป็น dev (เพราะข้อมูลมีน้อย)
+    dev_path = "data/maven/train_10types.json"
 
     train_data = load_json_dataset(train_path, limit=180)
     dev_data = load_json_dataset(dev_path, limit=20)
 
-    # -------------------------------------------------------
-    # ✅ TOKENIZE DATA
-    # -------------------------------------------------------
     tokenized_train = train_data.map(lambda x: tokenize_function(x, tokenizer, config))
     tokenized_dev = dev_data.map(lambda x: tokenize_function(x, tokenizer, config))
     data_collator = DataCollatorForSeq2Seq(tokenizer, model=model)
 
-    # -------------------------------------------------------
-    # ✅ TRAINING SETUP
-    # -------------------------------------------------------
     save_dir = os.path.join(config["finetune_dir"], "maven_t5_10types_lr1e-4")
     os.makedirs(save_dir, exist_ok=True)
 
-    # ❗ ลบ evaluation_strategy ออก (เวอร์ชัน 4.57.0 ยังไม่รองรับ)
     training_args = TrainingArguments(
         output_dir=save_dir,
         learning_rate=1e-4,
@@ -110,9 +88,6 @@ def main(config_path):
         data_collator=data_collator,
     )
 
-    # -------------------------------------------------------
-    # ✅ TRAIN
-    # -------------------------------------------------------
     logger.info("🚀 Starting fine-tuning on 10 event types...")
     trainer.train()
     logger.info("✅ Training complete!")
@@ -121,9 +96,6 @@ def main(config_path):
     tokenizer.save_pretrained(save_dir)
     logger.info(f"💾 Model saved at: {save_dir}")
 
-# -------------------------------------------------------
-# ✅ ENTRY POINT
-# -------------------------------------------------------
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser()
